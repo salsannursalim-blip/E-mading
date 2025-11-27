@@ -1,0 +1,14 @@
+# Large files
+*.zip
+*.pdf
+*.log
+
+# Uploads directory
+uploads/
+reports/
+
+# TCPDF library
+tcpdf/
+
+# Temporary files
+*.tmp

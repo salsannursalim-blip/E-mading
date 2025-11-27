@@ -1,0 +1,40 @@
+/* FORCE NAVBAR BLACK - Prioritas tertinggi untuk mengatasi semua konflik */
+
+/* Override SEMUA kemungkinan CSS yang menyebabkan warna biru/ungu pada navbar */
+.header-area .header-bottom,
+.main-header .header-bottom,
+.header-sticky,
+.header-area .main-header .header-bottom {
+    background: #ffffff !important;
+    background-image: none !important;
+    background-color: #ffffff !important;
+}
+
+/* Pastikan teks menu berwarna putih */
+.main-header .main-menu ul li a,
+.header-area .main-menu ul li a {
+    color: #141414 !important;
+}
+
+/* Hover tetap orange */
+.main-header .main-menu ul li:hover > a,
+.header-area .main-menu ul li:hover > a {
+    color: #fc3f00 !important;
+}
+
+/* Override dengan spesifisitas tinggi */
+body .header-area .header-bottom,
+html body .header-area .header-bottom {
+    background: #000000 !important;
+    background-image: none !important;
+}
+
+/* Hapus semua gradient */
+* {
+    background-image: none !important;
+}
+
+/* Override inline styles jika ada */
+.header-area .header-bottom[style] {
+    background: #000000 !important;
+}

@@ -1,0 +1,95 @@
+/* URGENT FIX: Mengatasi warna ungu pada header dan artikel terkait */
+
+/* 1. Header Navigation - Kembalikan ke warna HITAM asli */
+.header-area .header-bottom {
+    background: #000000 !important;
+    background-image: none !important;
+    background-color: #000000 !important;
+}
+
+/* 2. Menu links - kembalikan ke warna putih untuk kontras */
+.main-header .main-menu ul li a {
+    color: #ffffff !important;
+}
+
+/* 3. Hover state menu */
+.main-header .main-menu ul li:hover > a {
+    color: #fc3f00 !important;
+}
+
+/* 4. Artikel Terkait Section - Background putih */
+.sidebar,
+.sidebar .widget,
+.related-article,
+.widget {
+    background: #ffffff !important;
+    background-image: none !important;
+}
+
+/* 5. Judul widget artikel terkait */
+.sidebar h5,
+.widget h5 {
+    background: #f8f9fa !important;
+    background-image: none !important;
+    color: #333333 !important;
+    padding: 10px 15px !important;
+    border-radius: 5px !important;
+    margin-bottom: 15px !important;
+}
+
+/* 6. Link artikel terkait */
+.related-article h6 a {
+    color: #333333 !important;
+    text-decoration: none !important;
+}
+
+.related-article h6 a:hover {
+    color: #fc3f00 !important;
+}
+
+/* 7. Override SEMUA gradient yang menyebabkan warna ungu */
+* {
+    background-image: none !important;
+}
+
+/* 8. Khusus untuk elemen yang menggunakan linear-gradient dari global-elegant-theme */
+.header-area .header-bottom,
+.nav-tabs .nav-link.active,
+.btn, .btn-primary {
+    background-image: none !important;
+}
+
+/* Pastikan header tetap HITAM */
+.header-area .header-bottom {
+    background: #000000 !important;
+}
+
+/* 9. Tombol - kembalikan ke warna orange */
+.btn-primary {
+    background: #fc3f00 !important;
+    background-image: none !important;
+    border-color: #fc3f00 !important;
+}
+
+.btn-primary:hover {
+    background: #e6373d !important;
+    background-image: none !important;
+    border-color: #e6373d !important;
+}
+
+/* 10. Tab navigation */
+.nav-tabs .nav-link.active {
+    background: #fc3f00 !important;
+    background-image: none !important;
+    color: #ffffff !important;
+    border-color: #fc3f00 !important;
+}
+
+/* 11. Pastikan tidak ada elemen yang menggunakan warna ungu */
+*[style*="purple"],
+*[style*="violet"],
+*[style*="#667eea"],
+*[style*="#764ba2"] {
+    background: #ffffff !important;
+    background-image: none !important;
+}

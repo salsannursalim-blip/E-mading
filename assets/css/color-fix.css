@@ -1,0 +1,166 @@
+/* Fix untuk mengembalikan warna header dan artikel terkait ke warna asli */
+
+/* Override global-elegant-theme.css untuk header */
+.header-area .header-bottom {
+    background: #002e5b !important; /* Warna biru navy asli - bukan ungu */
+    background-image: none !important;
+}
+
+.header-area .header-top {
+    background: #000 !important; /* Warna hitam untuk top header */
+    background-image: none !important;
+}
+
+/* Menu Navigation Links - kembalikan ke warna asli */
+.main-header .main-menu ul li a {
+    color: #002e5b !important; /* Warna teks menu biru navy */
+}
+
+.main-header .main-menu ul li:hover > a {
+    color: #fc3f00 !important; /* Warna hover orange */
+}
+
+/* Sticky Header */
+.header-sticky.sticky-bar.sticky {
+    background: #fff !important;
+    background-image: none !important;
+}
+
+/* Override gradient yang menyebabkan warna ungu */
+.header-area .header-bottom,
+.main-header,
+.header-sticky {
+    background: #002e5b !important;
+    background-image: none !important;
+    background-color: #002e5b !important;
+}
+
+/* Artikel Terkait Section Background */
+.whats-news-area {
+    background: #fff !important; /* Background putih untuk artikel terkait */
+}
+
+/* Tab Navigation untuk artikel */
+.nav-tabs {
+    background: #f7f7f7 !important; /* Background abu-abu terang */
+    border: none !important;
+}
+
+.nav-tabs .nav-link {
+    color: #666 !important;
+    background: transparent !important;
+    border: none !important;
+}
+
+.nav-tabs .nav-link.active {
+    color: #fc3f00 !important; /* Warna orange untuk tab aktif */
+    background: #fff !important;
+    border-bottom: 2px solid #fc3f00 !important;
+}
+
+/* Card artikel dalam section */
+.single-what-news .what-cap {
+    background: #fff !important;
+}
+
+/* Trending section */
+.trending-area {
+    background: #fff !important;
+}
+
+/* Weekly news section */
+.weekly-news-area {
+    background: #fff !important;
+}
+
+/* Footer tetap dengan warna asli */
+.footer-area {
+    background: #000 !important;
+}
+
+/* Pastikan tidak ada background ungu yang tersisa */
+.section-bg, .purple-bg, .violet-bg {
+    background: #fff !important;
+}
+
+/* Override untuk semua elemen yang mungkin memiliki background ungu */
+*[style*="purple"], *[style*="violet"], *[style*="#800080"], *[style*="#9932cc"] {
+    background: #fff !important;
+}
+
+/* Khusus untuk sidebar artikel terkait jika ada */
+.blog_right_sidebar {
+    background: #fff !important;
+}
+
+.blog_right_sidebar .single_sidebar_widget {
+    background: #fbf9ff !important;
+}
+
+/* Override untuk semua elemen yang menggunakan gradient ungu dari global-elegant-theme */
+.sidebar .widget,
+.related-article,
+.article-sidebar,
+.widget {
+    background: #fff !important;
+    background-image: none !important;
+}
+
+.widget h5,
+.widget h4,
+.sidebar h5,
+.sidebar h4 {
+    background: #f8f9fa !important;
+    background-image: none !important;
+    color: #333 !important;
+    padding: 15px !important;
+    border-radius: 5px !important;
+}
+
+/* Pastikan artikel terkait tidak menggunakan warna ungu */
+.related-article h6 a {
+    color: #333 !important;
+}
+
+.related-article h6 a:hover {
+    color: #fc3f00 !important;
+}
+
+/* Override untuk semua gradient yang mungkin menyebabkan warna ungu */
+* {
+    background-image: none !important;
+}
+
+*[style*="linear-gradient"] {
+    background-image: none !important;
+}
+
+/* Khusus untuk admin dashboard - ubah warna tombol ke biru gelap sesuai sidebar */
+.admin-dashboard .btn-admin.btn-primary {
+    background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%) !important;
+    background-image: linear-gradient(135deg, #4a5568 0%, #2d3748 100%) !important;
+}
+
+.admin-dashboard .btn-admin.btn-primary:hover {
+    background: linear-gradient(135deg, #2d3748 0%, #4a5568 100%) !important;
+    background-image: linear-gradient(135deg, #2d3748 0%, #4a5568 100%) !important;
+}
+
+/* Pastikan sidebar admin tetap terlihat */
+.admin-dashboard .admin-sidebar {
+    display: block !important;
+    visibility: visible !important;
+    background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%) !important;
+}
+
+/* Tombol secondary untuk tombol Kembali */
+.admin-dashboard .btn-admin.btn-secondary {
+    background: linear-gradient(135deg, #6c757d 0%, #5a6268 100%) !important;
+    color: #fff !important;
+    display: inline-block !important;
+    visibility: visible !important;
+}
+
+.admin-dashboard .btn-admin.btn-secondary:hover {
+    background: linear-gradient(135deg, #5a6268 0%, #6c757d 100%) !important;
+}

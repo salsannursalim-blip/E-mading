@@ -1,0 +1,119 @@
+/* NAVBAR FIX - Warna konsisten untuk navbar */
+/* PRIORITAS TERTINGGI - Override semua CSS lain */
+
+/* 1. Header Top (bagian atas dengan cuaca) - HITAM */
+.header-area .header-top {
+    background: #000000 !important;
+    background-image: none !important;
+    background-color: #000000 !important;
+}
+
+.header-area .header-top * {
+    color: #ffffff !important;
+}
+
+/* 2. Header Bottom (navbar utama) - PUTIH */
+.header-area .header-bottom {
+    background: #ffffff !important;
+    background-image: none !important;
+    background-color: #ffffff !important;
+    border-bottom: 1px solid #e0e0e0 !important;
+}
+
+/* 3. Menu Navigation Links - BIRU */
+.main-header .main-menu ul li a {
+    color: #007bff !important;
+    font-weight: 500 !important;
+}
+
+/* 4. Menu Hover - ORANGE */
+.main-header .main-menu ul li:hover > a {
+    color: #fc3f00 !important;
+}
+
+/* 5. Submenu */
+.main-header .main-menu ul li ul.submenu {
+    background: #ffffff !important;
+    border: 1px solid #e0e0e0 !important;
+}
+
+.main-header .main-menu ul li ul.submenu li a {
+    color: #333333 !important;
+    padding: 10px 20px !important;
+}
+
+.main-header .main-menu ul li ul.submenu li a:hover {
+    color: #fc3f00 !important;
+    background: #f8f9fa !important;
+}
+
+/* 6. Sticky Header */
+.header-sticky.sticky-bar.sticky {
+    background: #ffffff !important;
+    background-image: none !important;
+    border-bottom: 1px solid #e0e0e0 !important;
+}
+
+/* 7. Mobile Menu */
+.mobile_menu {
+    background: #ffffff !important;
+}
+
+/* 8. Search Box */
+.search-box {
+    background: #ffffff !important;
+    border: 1px solid #e0e0e0 !important;
+}
+
+.search-box input {
+    color: #333333 !important;
+}
+
+/* 9. Notification Badge */
+.notification-badge {
+    background: #fc3f00 !important;
+    color: #ffffff !important;
+    border-radius: 50% !important;
+    padding: 2px 6px !important;
+    font-size: 10px !important;
+    margin-left: 5px !important;
+}
+
+/* 10. KRITIS: Override SEMUA gradient dari global-elegant-theme.css */
+.header-area .header-bottom,
+.main-header,
+.header-sticky {
+    background: #ffffff !important;
+    background-image: none !important;
+    background-color: #ffffff !important;
+}
+
+/* 11. Override gradient spesifik dari global-elegant-theme */
+.header-area .header-bottom {
+    background: #ffffff !important;
+    border-bottom: 1px solid #e0e0e0 !important;
+}
+
+/* 12. Pastikan tidak ada warna biru/ungu yang tersisa */
+*[style*="#002e5b"],
+*[style*="#667eea"],
+*[style*="#764ba2"],
+*[style*="blue"],
+*[style*="navy"],
+*[style*="purple"],
+*[style*="linear-gradient"] {
+    background: #ffffff !important;
+    background-image: none !important;
+}
+
+/* 13. Force override untuk semua elemen header */
+.header-area * {
+    background-image: none !important;
+}
+
+/* 14. Khusus untuk mengatasi CSS yang dimuat setelah ini */
+body .header-area .header-bottom {
+    background: #ffffff !important;
+    background-image: none !important;
+    border-bottom: 1px solid #e0e0e0 !important;
+}

@@ -1,0 +1,10 @@
+/* Fix navbar background menjadi putih */
+.header-area .header-bottom {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+}
+
+.header-sticky.sticky-bar.sticky {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+}
